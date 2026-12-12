@@ -38,7 +38,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 shadow-sm">
       <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
         <Link href={`/${locale}`} className="flex items-center gap-2">
-          <Image src="/images/cars/NoBgLogo.jpg" alt="Auto Mac Logo" width={64} height={64} className="rounded-md" />
+          <Image src="/images/cars/NoBgLogo.webp" alt="Auto Mac Logo" width={64} height={64} className="rounded-md" />
           <span className="text-xl font-bold text-primary font-headline">Auto Mac</span>
         </Link>
         <nav className="hidden md:flex items-center space-x-4">

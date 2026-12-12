@@ -12,7 +12,7 @@ export default function HeroSection() {
   return (
     <section className="relative h-[70vh] min-h-[400px] max-h-[600px] w-full flex items-center justify-center text-center text-white">
       <Image
-        src="/images/cars/HeroImage.jpg"
+        src="/images/cars/HeroImage.webp"
         alt="Modern cars parked at a dealership"
         layout="fill"
         objectFit="cover"

@@ -27,7 +27,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
             <Link href={`/${locale}`} className="flex items-center gap-2 mb-4">
-              <Image src="/images/cars/NoBgLogo.jpg" alt="Auto Mac Logo" width={64} height={64} className="rounded-md" />
+              <Image src="/images/cars/NoBgLogo.webp" alt="Auto Mac Logo" width={64} height={64} className="rounded-md" />
               <span className="text-xl font-bold text-primary font-headline">Auto Mac</span>
             </Link>
             <p className="text-sm">{t('tagline')}</p>

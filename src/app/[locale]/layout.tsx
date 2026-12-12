@@ -41,7 +41,7 @@ export async function generateMetadata({params: {locale}}: {params: {locale: str
       siteName: APP_NAME,
       images: [
         {
-          url: `${BASE_URL}/images/cars/Logo.jpg`, 
+          url: `${BASE_URL}/images/cars/Logo.webp`,
           width: 1200,
           height: 630,
           alt: `${APP_NAME} Dealership`,
@@ -65,7 +65,7 @@ export async function generateMetadata({params: {locale}}: {params: {locale: str
       telephone: false,
     },
     icons: {
-      icon: '/images/cars/NoBgLogo.jpg',
+      icon: '/images/cars/NoBgLogo.webp',
     },
   };
 }

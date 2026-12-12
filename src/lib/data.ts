@@ -9,7 +9,7 @@ export const carsData: Omit<Car, 'make' | 'model' | 'description' | 'features'>[
     year: 2018,
     price: 18500,
     mileage: 75000,
-    images: ['/images/cars/data/2018-Honda-Civic-LX.jpg', 'https://placehold.co/800x600.png', 'https://placehold.co/800x600.png'],
+    images: ['/images/cars/data/2018-Honda-Civic-LX.webp', 'https://placehold.co/800x600.png', 'https://placehold.co/800x600.png'],
     status: 'Sold',
   },
   {
@@ -17,7 +17,7 @@ export const carsData: Omit<Car, 'make' | 'model' | 'description' | 'features'>[
     year: 2019,
     price: 24000,
     mileage: 60000,
-    images: ['/images/cars/data/Toyota-RAV4-LE-2019.jpg', 'https://placehold.co/800x600.png', 'https://placehold.co/800x600.png'],
+    images: ['/images/cars/data/Toyota-RAV4-LE-2019.webp', 'https://placehold.co/800x600.png', 'https://placehold.co/800x600.png'],
     status: 'Sold',
   },
   {
@@ -25,7 +25,7 @@ export const carsData: Omit<Car, 'make' | 'model' | 'description' | 'features'>[
     year: 2017,
     price: 29500,
     mileage: 95000,
-    images: ['/images/cars/data/Ford-F-150-XLT-2017.jpg', 'https://placehold.co/800x600.png', 'https://placehold.co/800x600.png'],
+    images: ['/images/cars/data/Ford-F-150-XLT-2017.webp', 'https://placehold.co/800x600.png', 'https://placehold.co/800x600.png'],
     status: 'Sold',
   },
   {
@@ -33,7 +33,7 @@ export const carsData: Omit<Car, 'make' | 'model' | 'description' | 'features'>[
     year: 2020,
     price: 26800,
     mileage: 45000,
-    images: ['/images/cars/data/Mazda-CX-5-Tourning-2020.jpg', 'https://placehold.co/800x600.png', 'https://placehold.co/800x600.png'],
+    images: ['/images/cars/data/Mazda-CX-5-Tourning-2020.webp', 'https://placehold.co/800x600.png', 'https://placehold.co/800x600.png'],
     status: 'Sold',
   },
   {
@@ -41,7 +41,7 @@ export const carsData: Omit<Car, 'make' | 'model' | 'description' | 'features'>[
     year: 2021,
     price: 20500,
     mileage: 30000,
-    images: ['/images/cars/data/Hyundai-Elantra-Preferred-2021.jpg', 'https://placehold.co/800x600.png', 'https://placehold.co/800x600.png'],
+    images: ['/images/cars/data/Hyundai-Elantra-Preferred-2021.webp', 'https://placehold.co/800x600.png', 'https://placehold.co/800x600.png'],
     status: 'Sold',
   },
   {
@@ -49,7 +49,7 @@ export const carsData: Omit<Car, 'make' | 'model' | 'description' | 'features'>[
     year: 2014,
     price: 15500,
     mileage: 110000,
-    images: ['/images/cars/data/mini-cooper-2014.jpg', 'https://placehold.co/800x600.png', 'https://placehold.co/800x600.png'],
+    images: ['/images/cars/data/mini-cooper-2014.webp', 'https://placehold.co/800x600.png', 'https://placehold.co/800x600.png'],
     status: 'Available',
   },
   {
@@ -57,7 +57,7 @@ export const carsData: Omit<Car, 'make' | 'model' | 'description' | 'features'>[
     year: 2014,
     price: 19800,
     mileage: 125000,
-    images: ['/images/cars/data/Mercedes-C-2014.jpg', 'https://placehold.co/800x600.png', 'https://placehold.co/800x600.png'],
+    images: ['/images/cars/data/Mercedes-C-2014.webp', 'https://placehold.co/800x600.png', 'https://placehold.co/800x600.png'],
     status: 'Available',
   },
   {
@@ -65,15 +65,15 @@ export const carsData: Omit<Car, 'make' | 'model' | 'description' | 'features'>[
     year: 2016,
     price: 27900,
     mileage: 175306,
-    images: ['/images/cars/data/2016 E400 4Matic/exterior 1.jpg',
-            '/images/cars/data/2016 E400 4Matic/exterior 2.jpg',
-            '/images/cars/data/2016 E400 4Matic/exterior 3.jpg',
-            '/images/cars/data/2016 E400 4Matic/exterior 4.jpg',
-            '/images/cars/data/2016 E400 4Matic/exterior 5.jpg',
-            '/images/cars/data/2016 E400 4Matic/exterior 6.jpg',
-            '/images/cars/data/2016 E400 4Matic/interior 1.jpg',
-            '/images/cars/data/2016 E400 4Matic/interior 2.jpg',
-            '/images/cars/data/2016 E400 4Matic/interior 3.jpg',],
+    images: ['/images/cars/data/2016 E400 4Matic/exterior 1.webp',
+            '/images/cars/data/2016 E400 4Matic/exterior 2.webp',
+            '/images/cars/data/2016 E400 4Matic/exterior 3.webp',
+            '/images/cars/data/2016 E400 4Matic/exterior 4.webp',
+            '/images/cars/data/2016 E400 4Matic/exterior 5.webp',
+            '/images/cars/data/2016 E400 4Matic/exterior 6.webp',
+            '/images/cars/data/2016 E400 4Matic/interior 1.webp',
+            '/images/cars/data/2016 E400 4Matic/interior 2.webp',
+            '/images/cars/data/2016 E400 4Matic/interior 3.webp',],
     status: 'Available',
   }
 ];
